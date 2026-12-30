@@ -1,9 +1,14 @@
 {
     "aliases": {
-        "latest": "v1.0",
-        "stable": "v1.0"
+        "latest": "v1.1.2",
+        "stable": "v1.1.2"
     },
     "versions": {
+        "v1.1.2": {
+            "label": "1.1.2",
+            "public": true,
+            "order": 1102
+        },
         "v1.0": {
             "label": "1.0",
             "public": true,
